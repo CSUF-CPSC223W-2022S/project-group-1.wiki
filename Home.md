@@ -1,7 +1,7 @@
 # Welcome to the project-group-1 wiki!
 ## Project Title: At A Glance
 
-Authors:
+Authors:  
 -Luis Alvarado (luisalvarado@csu.fullerton.edu)  
 -Yao Lin (yao.lin332@csu.fullerton.edu)  
 -Brian Escobar (brianescobar523@csu.fullerton.edu)  
@@ -24,4 +24,5 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 **Motivational quotes** - Yao Lin - Give the user motivational quotes on a day-to-day basis. Getting the quotes from an API instead of hard coding. Allow users to choose the themes of the quotes. Changes based on the theme color of the app.
 
 **Calendar View** - Abraham Medina - Import calendar view into the app to set notifications.
-UI, homepage, settings screens, etc(Collaborative) - Work on the homepage of the app. Various screens
+
+**UI, homepage, settings screens, etc** - Collaborative - Work on the homepage of the app. Various screens
