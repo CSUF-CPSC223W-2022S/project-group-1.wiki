@@ -17,11 +17,11 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 
 ### Features
 
-#### Keeping track of tasks - Luis Alvarado - Create a UI that allows the user to add tasks to do and once the task is completed it can be highlighted as done.
+**Keeping track of tasks** - Luis Alvarado - Create a UI that allows the user to add tasks to do and once the task is completed it can be highlighted as done.
 
-#### Notifications - Brian Escobar - When a task or event is happening or due in 10 minutes, send out a notification. Time can be customized. 
+**Notifications** - Brian Escobar - When a task or event is happening or due in 10 minutes, send out a notification. Time can be customized. 
 
-#### Motivational quotes - Yao Lin - Give the user motivational quotes on a day-to-day basis. Getting the quotes from an API instead of hard coding. Allow users to choose the themes of the quotes. Changes based on the theme color of the app.
+**Motivational quotes** - Yao Lin - Give the user motivational quotes on a day-to-day basis. Getting the quotes from an API instead of hard coding. Allow users to choose the themes of the quotes. Changes based on the theme color of the app.
 
-#### Calendar View - Abraham Medina - Import calendar view into the app to set notifications.
+**Calendar View** - Abraham Medina - Import calendar view into the app to set notifications.
 UI, homepage, settings screens, etc(Collaborative) - Work on the homepage of the app. Various screens
