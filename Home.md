@@ -2,10 +2,10 @@
 ## Project Title: At A Glance
 
 Authors:
--Luis Alvarado (luisalvarado@csu.fullerton.edu)
--Yao Lin (yao.lin332@csu.fullerton.edu)
--Brian Escobar (brianescobar523@csu.fullerton.edu)
--Abraham Medina (abrahammda@csu.fullerton.edu)
+-Luis Alvarado (luisalvarado@csu.fullerton.edu)  
+-Yao Lin (yao.lin332@csu.fullerton.edu)  
+-Brian Escobar (brianescobar523@csu.fullerton.edu)  
+-Abraham Medina (abrahammda@csu.fullerton.edu)  
 
 ### Background and motivation
 
