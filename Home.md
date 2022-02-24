@@ -1,0 +1,27 @@
+# Welcome to the project-group-1 wiki!
+## Project Title: At A Glance
+
+Authors:
+-Luis Alvarado (luisalvarado@csu.fullerton.edu)
+-Yao Lin (yao.lin332@csu.fullerton.edu)
+-Brian Escobar (brianescobar523@csu.fullerton.edu)
+-Abraham Medina (abrahammda@csu.fullerton.edu)
+
+### Background and motivation
+
+Keeping track of what is going on can be tough. Making an app that is intuitive in its design makes planning easy. Common iOS apps like Reminders, and the Calendar app can be confusing in design, and clutter your notification center. We believe there is a simpler solution to setting reminders, marking important dates, and a structured way to organize your days, all while giving you the little messages you need to start your day.
+
+### Summary
+
+This app is a planner that helps you keep track of your daily tasks by creating a to-do list and allowing the user to delete a task once it’s completed. You can add features each day and mark them complete as they finish. You may also set reminders for the day in a clear, concise manner that can be organized by date, time, and duration. Daily motivational quotes that change from day to day are also a feature, which can help users stay focused with the little pick-me-up to start their day.
+
+### Features
+
+#### Keeping track of tasks - Luis Alvarado - Create a UI that allows the user to add tasks to do and once the task is completed it can be highlighted as done.
+
+#### Notifications - Brian Escobar - When a task or event is happening or due in 10 minutes, send out a notification. Time can be customized. 
+
+#### Motivational quotes - Yao Lin - Give the user motivational quotes on a day-to-day basis. Getting the quotes from an API instead of hard coding. Allow users to choose the themes of the quotes. Changes based on the theme color of the app.
+
+#### Calendar View - Abraham Medina - Import calendar view into the app to set notifications.
+UI, homepage, settings screens, etc(Collaborative) - Work on the homepage of the app. Various screens
