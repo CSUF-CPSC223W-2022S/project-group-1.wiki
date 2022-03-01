@@ -2,10 +2,10 @@
 ## Project Title: At A Glance
 
 Authors:  
--Luis Alvarado (luisalvarado@csu.fullerton.edu)  
--Yao Lin (yao.lin332@csu.fullerton.edu)  
--Brian Escobar (brianescobar523@csu.fullerton.edu)  
--Abraham Medina (abrahammda@csu.fullerton.edu)  
+1. Luis Alvarado (luisalvarado@csu.fullerton.edu)  
+2. Yao Lin (yao.lin332@csu.fullerton.edu)  
+3. Brian Escobar (brianescobar523@csu.fullerton.edu)  
+4. Abraham Medina (abrahammda@csu.fullerton.edu)  
 
 ### Background and motivation
 
@@ -17,12 +17,12 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 
 ### Features
 
-**Keeping track of tasks** - Luis Alvarado - Create a UI that allows the user to add tasks to do and once the task is completed it can be highlighted as done.
+1. **Keeping track of tasks** - Luis Alvarado - Create a UI that allows the user to add tasks to do and once the task is completed it can be highlighted as done.
 
-**Notifications** - Brian Escobar - When a task or event is happening or due in 10 minutes, send out a notification. Time can be customized. 
+2. **Notifications** - Brian Escobar - When a task or event is happening or due in 10 minutes, send out a notification. Time can be customized. 
 
-**Motivational quotes** - Yao Lin - Give the user motivational quotes on a day-to-day basis. Getting the quotes from an API instead of hard coding. Allow users to choose the themes of the quotes. Changes based on the theme color of the app.
+3. **Motivational quotes** - Yao Lin - Give the user motivational quotes on a day-to-day basis. Getting the quotes from an API instead of hard coding. Allow users to choose the themes of the quotes. Changes based on the theme color of the app.
 
-**Calendar View** - Abraham Medina - Import calendar view into the app to set notifications.
+4. **Calendar View** - Abraham Medina - Import calendar view into the app to set notifications.
 
-**UI, homepage, settings screens, etc** - Collaborative - Work on the homepage of the app. Various screens
+5. **UI, homepage, settings screens, etc** - Collaborative - Work on the homepage of the app. Various screens
