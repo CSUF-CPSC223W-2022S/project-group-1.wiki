@@ -26,3 +26,26 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 4. **Calendar View** - Abraham Medina - Import calendar view into the app to set notifications.
 
 5. **UI, homepage, settings screens, etc** - Collaborative - Work on the homepage of the app. Various screens
+
+### 3/9 Milestones
+#### Luis Alvarado
+1. Created my own branch for the todo feature
+2. Created a todo storyboard
+3. Created a class with functions needed for the TODO list 
+4. Created test cases to see if functions are working correctly.
+
+#### Brian Escobar
+1. Create a notifications class
+2. Create properties and methods for the class
+3. Create unit tests for methods
+
+
+#### Yao Lin
+1. Create button on the home page that redirect to motivational quotes storyboard
+2. Create a class that store the quotes
+3. Create tests to test the class that store the quotes
+
+#### Abraham Medina
+1. Created branch
+2. Created class to hold calendar functions/storyboard
+3. Buttons to redirect from the home screen to the calendar/scheduling screen
