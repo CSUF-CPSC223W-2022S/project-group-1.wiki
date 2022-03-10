@@ -46,6 +46,6 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 3. Create tests to test the class that store the quotes
 
 #### Abraham Medina
-1. Created branch
-2. Created class to hold calendar functions/storyboard
-3. Buttons to redirect from the home screen to the calendar/scheduling screen
+1. Created calendar view page. Next milestone = Adding events to dates
+2. Created classes to hold calendar functions/methods.
+3. Buttons to move between months from the home screen
