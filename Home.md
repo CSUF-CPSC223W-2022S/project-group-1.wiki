@@ -47,5 +47,5 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 
 #### Abraham Medina
 1. Created calendar view page. Next milestone = Adding events to dates
-2. Created classes to hold calendar functions/methods.
+2. Created classes to hold calendar functions/methods & display on ViewController
 3. Buttons to move between months from the home screen
