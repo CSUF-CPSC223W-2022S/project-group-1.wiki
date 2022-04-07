@@ -39,7 +39,6 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 2. Create properties and methods for the class
 3. Create unit tests for methods
 
-
 #### Yao Lin
 1. Create button on the home page that redirect to motivational quotes storyboard
 2. Create a class that store the quotes
@@ -49,3 +48,45 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 1. Created calendar view page. Next milestone = Adding events to dates
 2. Created classes to hold calendar functions/methods & display on ViewController
 3. Buttons to move between months from the home screen
+
+###3/23 Milestones
+####Luis Alvarado
+1. Added a pop-up for adding new tasks onto the to-do list.
+2. Added a way to view to-do tasks on a table view.
+3. Saved Data when the app is closed. 
+
+####Brian Escobar
+1. Make class work with the view controller
+2. Update class to work better/ be more organized
+3. Unit tests
+
+####Yao Lin
+1. Add timer function to the app
+2. Ability to set the timer to minutes/seconds
+3. Alert through notifications
+
+####Abraham Medina
+1. Tweak to make calendar page more accessible 
+2. Update/Organized classes for dates; etc
+
+###4/7 Milestones
+####Luis Alvarado
+1. Added swipe to delete
+2. Added editing button
+3. Working on Unit testing
+
+####Brian Escobar
+1. Update class to be a list of notifications
+2. Create UI to take in and store notification data
+3. Unit tests
+
+####Yao Lin
+1. Added test for motivational quotes
+2. Added test for the timer function
+3. Added UITest for the timer function
+
+####Abraham Medina
+1. Working on swapping from main storyboard to separate
+2. Swapping outlets to align with correct storyboard
+3. Working on a add tasks to calendar date feature
+
