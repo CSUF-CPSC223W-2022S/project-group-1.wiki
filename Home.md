@@ -92,3 +92,21 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 2. Swapping outlets to align with correct storyboard
 3. Working on a add tasks to calendar date feature
 
+### 5/5 Milestone 
+#### Luis Alvarado
+1. Created a new view controller for adding/editing a task.
+2. Added the load and save function.
+
+#### Brian Escobar
+1. Displayed notification information from a tableview 
+2. Fixed notifications to appear while the application is running
+3. Passed notification class between multiple view controllers 
+
+#### Abraham Medina
+1. Created Event view controller to allow for notifications to be set
+2. Created a weekly view controller to view a users week
+3. Created classes for each view controller
+
+#### Yao Lin
+1. Use ZenQuote API to retrieve motivational quotes
+2. Use Unsplash API to retrieve cool images for the quotes
