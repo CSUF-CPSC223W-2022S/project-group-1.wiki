@@ -17,7 +17,7 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 
 ### Features
 
-1. **Keeping track of tasks** - Luis Alvarado - Create a UI that allows the user to add tasks to do and once the task is completed it can be highlighted as done.
+1. **Keeping track of tasks** - Luis Alvarado - Create a UI that allows the user to add tasks. Once the task is completed it can be selected and deleted.
 
 2. **Notifications** - Brian Escobar - When a task or event is happening or due in 10 minutes, send out a notification. Time can be customized. 
 
