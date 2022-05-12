@@ -114,9 +114,12 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 
 
 ### 5/13 Final Milestone
-### Luis Alvarado
+#### Luis Alvarado
 1. Added tab bars onto the main screen.
 2. linked tab bars to storyboard references.
 
 #### Brian Escobar
 1. Added new meal feature 
+
+#### Abraham Medina
+1. fixed add button on the calendar view screen. 
