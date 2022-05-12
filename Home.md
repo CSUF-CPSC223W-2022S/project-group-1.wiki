@@ -113,7 +113,7 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 2. Use Unsplash API to retrieve cool images for the quotes
 
 
-###5/13 Final Milestone
+### 5/13 Final Milestone
 ### Luis Alvarado
 1. Added tab bars onto the main screen.
 2. linked tab bars to storyboard references.
