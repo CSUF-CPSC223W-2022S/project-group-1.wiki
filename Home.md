@@ -40,24 +40,24 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 3. Create unit tests for methods
 
 #### Yao Lin
-1. Create button on the home page that redirect to motivational quotes storyboard
-2. Create a class that store the quotes
-3. Create tests to test the class that store the quotes
+1. Create a button on the home page that redirects to motivational quotes storyboard
+2. Create a class that stores the quotes
+3. Create tests to test the class that stores the quotes
 
 #### Abraham Medina
 1. Created calendar view page. Next milestone = Adding events to dates
-2. Created classes to hold calendar functions/methods & display on ViewController
+2. Created classes to hold calendar functions/methods & display them on ViewController
 3. Buttons to move between months from the home screen
 
 
 ### 3/23 Milestones
 #### Luis Alvarado
-1. Added a pop-up for adding new tasks onto the to-do list.
+1. Added a pop-up for adding new tasks to the to-do list.
 2. Added a way to view to-do tasks on a table view.
 3. Saved Data when the app is closed. 
 
 #### Brian Escobar
-1. Make class work with the view controller
+1. Make classwork with the view controller
 2. Update class to work better/ be more organized
 3. Unit tests
 
@@ -68,7 +68,7 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 
 #### Abraham Medina
 1. Tweak to make calendar page more accessible 
-2. Update/Organized classes for dates; etc
+2. Update/Organize classes for dates; etc
 
 
 ### 4/7 Milestones
@@ -88,9 +88,10 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 3. Added UITest for the timer function
 
 #### Abraham Medina
-1. Working on swapping from main storyboard to separate
-2. Swapping outlets to align with correct storyboard
-3. Working on a add tasks to calendar date feature
+1. Working on swapping from the main storyboard to separate
+2. Swapping outlets to align with the correct storyboard
+3. Working on add tasks to the calendar date feature
+
 
 ### 5/5 Milestone 
 #### Luis Alvarado
@@ -98,15 +99,24 @@ This app is a planner that helps you keep track of your daily tasks by creating 
 2. Added the load and save function.
 
 #### Brian Escobar
-1. Displayed notification information from a tableview 
+1. Displayed notification information from a table view 
 2. Fixed notifications to appear while the application is running
 3. Passed notification class between multiple view controllers 
 
 #### Abraham Medina
 1. Created Event view controller to allow for notifications to be set
-2. Created a weekly view controller to view a users week
+2. Created a weekly view controller to view a user's week
 3. Created classes for each view controller
 
 #### Yao Lin
 1. Use ZenQuote API to retrieve motivational quotes
 2. Use Unsplash API to retrieve cool images for the quotes
+
+
+###5/13 Final Milestone
+### Luis Alvarado
+1. Added tab bars onto the main screen.
+2. linked tab bars to storyboard references.
+
+#### Brian Escobar
+1. Added new meal feature 
